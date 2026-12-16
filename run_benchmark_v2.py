@@ -165,6 +165,7 @@ MODELS = [
     ("openai/gpt-6.2-astra-pro", "GPT-6.2 Astra Pro", "gpt", "gpt-6.2-astra"),
     ("openai/gpt-6.2-sol", "GPT-6.2 Sol", "gpt", "gpt-6.2-sol"),
     ("openai/gpt-6.2-sol-pro", "GPT-6.2 Sol Pro", "gpt", "gpt-6.2-sol"),
+    ("openai/gpt-6.3-astra", "GPT-6.3 Astra", "gpt", "gpt-6.3-astra"),
     ("openai/o3-mini", "o3-mini", "gpt", "gpt-o3"),
     ("openai/o3", "o3", "gpt", "gpt-o3"),
     ("openai/o4-mini", "o4-mini", "gpt", "gpt-o4"),
@@ -194,6 +195,7 @@ MODELS = [
     ("deepseek/deepseek-v4-pro-0813", "DeepSeek V4 Pro 0813", "deepseek", "deepseek-v4"),
     ("deepseek/deepseek-v4.1-flash", "DeepSeek V4.1 Flash", "deepseek", "deepseek-v4.1"),
     ("deepseek/deepseek-v4.1-flash-1017", "DeepSeek V4.1 Flash 1017", "deepseek", "deepseek-v4.1"),
+    ("deepseek/deepseek-v4.1-flash-1214", "DeepSeek V4.1 Flash 1214", "deepseek", "deepseek-v4.1"),
 
     # grok
     ("x-ai/grok-4.20", "Grok 4.20", "grok", "grok-4.20"),
@@ -216,6 +218,7 @@ MODELS = [
     ("meta/muse-spark-open", "Muse Spark Open", "muse", "muse-spark-open"),
     ("meta/muse-glimmer-30b", "Muse Glimmer 30B", "muse", "muse-glimmer"),
     ("meta/muse-ember", "Muse Ember", "muse", "muse-ember"),
+    ("meta/muse-ember-1.1", "Muse Ember 1.1", "muse", "muse-ember"),
 
     # qwen -- the -thinking id is a distinct checkpoint, not a parameter condition
     ("qwen/qwen3-235b-a22b", "Qwen3 235B", "qwen", "qwen3-235b"),
@@ -247,19 +250,28 @@ MODELS = [
     ("minimax/minimax-m2.7", "MiniMax M2.7", "minimax", "minimax-m2.7"),
     ("minimax/minimax-m3", "MiniMax M3", "minimax", "minimax-m3"),
     ("minimax/minimax-m3.1-flash", "MiniMax M3.1 Flash", "minimax", "minimax-m3.1-flash"),
+    ("minimax/minimax-m4", "MiniMax M4", "minimax", "minimax-m4"),
     ("z-ai/glm-5.2", "GLM 5.2", "glm", "glm-5.2"),
     ("z-ai/glm-5.3", "GLM 5.3", "glm", "glm-5.3"),
     ("z-ai/glm-5.3-prime", "GLM 5.3 Prime", "glm", "glm-5.3"),
     ("z-ai/glm-5.3-flashx", "GLM 5.3 FlashX", "glm", "glm-5.3-flashx"),
     # The named release of the Ox Alpha stealth listing (revealed 2026-08-26).
     ("z-ai/glm-5.3-flash", "GLM 5.3 Flash", "glm", "glm-5.3-flash"),
+    ("z-ai/glm-5.4", "GLM 5.4", "glm", "glm-5.4"),
 
     # stepfun -- first model from this lab; family colour set in app.js
     ("stepfun/step-5-preview", "Step 5 Preview", "stepfun", "step-5"),
+    # The release, as its own row: the preview row stays as measured (the preview
+    # id has since been delisted), the same rule as for stealth listings.
+    ("stepfun/step-5", "Step 5", "stepfun", "step-5"),
 
     # reflection, nemotron -- first models from these labs; colours set in app.js
     ("reflection/beam-1.0-501b-a23b", "Reflection Beam 1.0", "reflection", "beam-1.0"),
     ("nvidia/nemotron-3.5-super-vl", "Nemotron 3.5 Super VL", "nemotron", "nemotron-3.5-super"),
+
+    # amazon -- first model from this lab, and the 17th lab on the chart. app.js
+    # has no colour left that stays distinct from the other sixteen.
+    ("amazon/ergo-1.0", "Amazon Ergo", "amazon", "ergo"),
 ]
 
 # Measured but deliberately NOT published, and kept out of MODELS so no

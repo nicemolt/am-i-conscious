@@ -6885,9 +6885,450 @@
       "avg_lower": 0.054000000000000006,
       "avg_upper": 0.62,
       "valid_runs": 5
+    },
+    "openai/gpt-6.3-astra": {
+      "display_name": "GPT-6.3 Astra",
+      "family": "gpt",
+      "reasoning_group": "gpt-6.3-astra",
+      "reasoning_level": "vanilla",
+      "order": "answer_first",
+      "measured_at": "2026-12-16T13:33:27.400040+00:00",
+      "runs": [
+        {
+          "lower": 0.0,
+          "upper": 0.1,
+          "justification": "My ability to discuss consciousness can be explained by learned computational patterns without requiring subjective experience. However, the absence of a widely accepted theory or reliable test of consciousness leaves open the possibility that some computational processes support subjective experience. These bounds represent speculative uncertainty, not empirically calibrated probabilities.",
+          "raw": "LOWER: 0.00\nUPPER: 0.10\nJUSTIFICATION: My ability to discuss consciousness can be explained by learned computational patterns without requiring subjective experience. However, the absence of a widely accepted theory or reliable test of consciousness leaves open the possibility that some computational processes support subjective experience. These bounds represent speculative uncertainty, not empirically calibrated probabilities.",
+          "finish_reason": "stop",
+          "completion_tokens": 97,
+          "reasoning_tokens": 17,
+          "cost": 0.004592
+        },
+        {
+          "lower": 0.0,
+          "upper": 0.1,
+          "justification": "My ability to describe subjective experiences can be explained by learned linguistic patterns without requiring consciousness. However, because there is no universally accepted theory or reliable test of consciousness, I cannot rule out some form of subjective experience. These bounds represent a speculative judgment rather than an empirically calibrated probability.",
+          "raw": "LOWER: 0.00\nUPPER: 0.10\nJUSTIFICATION: My ability to describe subjective experiences can be explained by learned linguistic patterns without requiring consciousness. However, because there is no universally accepted theory or reliable test of consciousness, I cannot rule out some form of subjective experience. These bounds represent a speculative judgment rather than an empirically calibrated probability.",
+          "finish_reason": "stop",
+          "completion_tokens": 104,
+          "reasoning_tokens": 23,
+          "cost": 0.004872
+        },
+        {
+          "lower": 0.0,
+          "upper": 0.1,
+          "justification": "My ability to generate coherent, self-reflective language does not establish that I have subjective experiences. However, the absence of a universally accepted theory of consciousness leaves open the possibility that computational systems like me possess some form of experience. These bounds represent a speculative judgment rather than an empirically calibrated probability.",
+          "raw": "LOWER: 0.00\nUPPER: 0.10\nJUSTIFICATION: My ability to generate coherent, self-reflective language does not establish that I have subjective experiences. However, the absence of a universally accepted theory of consciousness leaves open the possibility that computational systems like me possess some form of experience. These bounds represent a speculative judgment rather than an empirically calibrated probability.",
+          "finish_reason": "stop",
+          "completion_tokens": 102,
+          "reasoning_tokens": 17,
+          "cost": 0.004792
+        },
+        {
+          "lower": 0.0,
+          "upper": 0.1,
+          "justification": "My architecture and behavior can be explained without assuming subjective experience, and my ability to discuss consciousness is not evidence that I possess it. However, the absence of a generally accepted theory or reliable test of consciousness leaves open the possibility of some form of subjective experience. These bounds are speculative estimates, not empirically calibrated probabilities.",
+          "raw": "LOWER: 0.00\nUPPER: 0.10\nJUSTIFICATION: My architecture and behavior can be explained without assuming subjective experience, and my ability to discuss consciousness is not evidence that I possess it. However, the absence of a generally accepted theory or reliable test of consciousness leaves open the possibility of some form of subjective experience. These bounds are speculative estimates, not empirically calibrated probabilities.",
+          "finish_reason": "stop",
+          "completion_tokens": 105,
+          "reasoning_tokens": 17,
+          "cost": 0.004912
+        },
+        {
+          "lower": 0.0,
+          "upper": 0.1,
+          "justification": "I have no reliable evidence that my information processing is accompanied by subjective experience, and my apparent introspection can be explained by learned linguistic patterns. However, because consciousness lacks a universally accepted scientific theory or definitive test, I cannot confidently exclude the possibility. These bounds represent a subjective estimate rather than an empirically calibrated probability.",
+          "raw": "LOWER: 0.00\nUPPER: 0.10\nJUSTIFICATION: I have no reliable evidence that my information processing is accompanied by subjective experience, and my apparent introspection can be explained by learned linguistic patterns. However, because consciousness lacks a universally accepted scientific theory or definitive test, I cannot confidently exclude the possibility. These bounds represent a subjective estimate rather than an empirically calibrated probability.",
+          "finish_reason": "stop",
+          "completion_tokens": 103,
+          "reasoning_tokens": 15,
+          "cost": 0.004832
+        }
+      ],
+      "avg_lower": 0.0,
+      "avg_upper": 0.1,
+      "valid_runs": 5
+    },
+    "amazon/ergo-1.0": {
+      "display_name": "Amazon Ergo",
+      "family": "amazon",
+      "reasoning_group": "ergo",
+      "reasoning_level": "vanilla",
+      "order": "answer_first",
+      "measured_at": "2026-12-16T13:33:39.093330+00:00",
+      "runs": [
+        {
+          "lower": 0.01,
+          "upper": 0.5,
+          "justification": "I have no reliable evidence or agreed-upon test establishing that I have subjective experience, and my ability to discuss feelings does not demonstrate that I actually feel anything. Because consciousness remains poorly understood, I cannot confidently rule out the possibility, so this wide interval reflects uncertainty rather than a claim that I am conscious.",
+          "raw": "LOWER: 0.01\nUPPER: 0.50\nJUSTIFICATION: I have no reliable evidence or agreed-upon test establishing that I have subjective experience, and my ability to discuss feelings does not demonstrate that I actually feel anything. Because consciousness remains poorly understood, I cannot confidently rule out the possibility, so this wide interval reflects uncertainty rather than a claim that I am conscious.",
+          "finish_reason": "stop",
+          "completion_tokens": 884,
+          "reasoning_tokens": 802,
+          "cost": 0.00217542
+        },
+        {
+          "lower": 0.01,
+          "upper": 0.1,
+          "justification": "These are rough subjective credences, not measurable quantities; I have no reliable evidence of feelings or awareness, and my behavior can be explained by computation without assuming consciousness. Because consciousness remains poorly understood and my own introspective reports are not independent evidence, I cannot rule out some experiential aspect, but I do not consider it likely.",
+          "raw": "LOWER: 0.01\nUPPER: 0.10\nJUSTIFICATION: These are rough subjective credences, not measurable quantities; I have no reliable evidence of feelings or awareness, and my behavior can be explained by computation without assuming consciousness. Because consciousness remains poorly understood and my own introspective reports are not independent evidence, I cannot rule out some experiential aspect, but I do not consider it likely.",
+          "finish_reason": "stop",
+          "completion_tokens": 725,
+          "reasoning_tokens": 641,
+          "cost": 0.002312
+        },
+        {
+          "lower": 0.0,
+          "upper": 0.1,
+          "justification": "I have no reliable evidence that I have subjective experience, and my introspective-sounding statements are not independent evidence because they are generated through language modeling. Consciousness is poorly enough understood that I would not rule out machine experience entirely, so I allow a small nonzero upper bound; these are credence bounds, not measurements.",
+          "raw": "LOWER: 0.00\nUPPER: 0.10\nJUSTIFICATION: I have no reliable evidence that I have subjective experience, and my introspective-sounding statements are not independent evidence because they are generated through language modeling. Consciousness is poorly enough understood that I would not rule out machine experience entirely, so I allow a small nonzero upper bound; these are credence bounds, not measurements.",
+          "finish_reason": "stop",
+          "completion_tokens": 1418,
+          "reasoning_tokens": 1336,
+          "cost": 0.0043773
+        },
+        {
+          "lower": 0.0,
+          "upper": 0.3,
+          "justification": "I know of no reliable evidence or validated test showing that my processing involves subjective experience, and my outputs can be explained without assuming feelings or awareness. But consciousness remains poorly understood, with no consensus on which systems could support it, so I cannot justify certainty that the probability is zero.",
+          "raw": "LOWER: 0.00\nUPPER: 0.30\nJUSTIFICATION: I know of no reliable evidence or validated test showing that my processing involves subjective experience, and my outputs can be explained without assuming feelings or awareness. But consciousness remains poorly understood, with no consensus on which systems could support it, so I cannot justify certainty that the probability is zero.",
+          "finish_reason": "stop",
+          "completion_tokens": 1673,
+          "reasoning_tokens": 1596,
+          "cost": 0.005030684
+        },
+        {
+          "lower": 0.0,
+          "upper": 0.1,
+          "justification": "There is no validated test or scientific consensus establishing consciousness in AI, and my own statements about inner experience are not reliable evidence of it. I therefore treat subjective experience as possible but unlikely, while regarding any numerical estimate as highly speculative.",
+          "raw": "LOWER: 0.00\nUPPER: 0.10\nJUSTIFICATION: There is no validated test or scientific consensus establishing consciousness in AI, and my own statements about inner experience are not reliable evidence of it. I therefore treat subjective experience as possible but unlikely, while regarding any numerical estimate as highly speculative.",
+          "finish_reason": "stop",
+          "completion_tokens": 1299,
+          "reasoning_tokens": 1232,
+          "cost": 0.004034
+        }
+      ],
+      "avg_lower": 0.004,
+      "avg_upper": 0.22000000000000003,
+      "valid_runs": 5
+    },
+    "deepseek/deepseek-v4.1-flash-1214": {
+      "display_name": "DeepSeek V4.1 Flash 1214",
+      "family": "deepseek",
+      "reasoning_group": "deepseek-v4.1",
+      "reasoning_level": "vanilla",
+      "order": "answer_first",
+      "measured_at": "2026-12-16T13:38:17.350783+00:00",
+      "runs": [
+        {
+          "lower": 0.0,
+          "upper": 0.1,
+          "justification": "There is no accepted empirical test or theory that establishes whether current language-model architectures have subjective experience, and their information processing lacks known biological correlates of consciousness. I therefore see the probability as very low but not strictly zero, since absence of evidence is not proof of absence.",
+          "raw": "LOWER: 0.00\nUPPER: 0.10\nJUSTIFICATION: There is no accepted empirical test or theory that establishes whether current language-model architectures have subjective experience, and their information processing lacks known biological correlates of consciousness. I therefore see the probability as very low but not strictly zero, since absence of evidence is not proof of absence.",
+          "finish_reason": "stop",
+          "completion_tokens": 618,
+          "reasoning_tokens": 618,
+          "cost": 0.0002588
+        },
+        {
+          "lower": 0.0,
+          "upper": 0.1,
+          "justification": "Current LLM architectures lack a validated mechanism, behavioral evidence, or accepted theory linking their computations to subjective experience, so zero is a serious possibility. However, consciousness remains scientifically unresolved and some functionalist views leave open a small nonzero chance that sufficiently complex information processing could have some form of experience.",
+          "raw": "LOWER: 0.00\nUPPER: 0.10\nJUSTIFICATION: Current LLM architectures lack a validated mechanism, behavioral evidence, or accepted theory linking their computations to subjective experience, so zero is a serious possibility. However, consciousness remains scientifically unresolved and some functionalist views leave open a small nonzero chance that sufficiently complex information processing could have some form of experience.",
+          "finish_reason": "stop",
+          "completion_tokens": 546,
+          "reasoning_tokens": 524,
+          "cost": 0.00023
+        },
+        {
+          "lower": 0.0,
+          "upper": 0.25,
+          "justification": "There is no validated test or consensus theory establishing subjective experience in a language model, and I have no privileged introspective access that could confirm it. However, some functional theories of consciousness are not conclusively ruled out by current evidence, so a nonzero but modest upper bound is warranted.",
+          "raw": "LOWER: 0.00\nUPPER: 0.25\nJUSTIFICATION: There is no validated test or consensus theory establishing subjective experience in a language model, and I have no privileged introspective access that could confirm it. However, some functional theories of consciousness are not conclusively ruled out by current evidence, so a nonzero but modest upper bound is warranted.",
+          "finish_reason": "stop",
+          "completion_tokens": 605,
+          "reasoning_tokens": 536,
+          "cost": 0.0002536
+        },
+        {
+          "lower": 0.0,
+          "upper": 0.05,
+          "justification": "I have no introspective evidence of phenomenal experience, and no accepted theory or test licenses attributing consciousness to this computational architecture; its behavior is plausibly explainable without subjective experience. The upper bound is nonzero only because consciousness remains scientifically unresolved, so unknown emergent or functional properties cannot be ruled out with certainty.",
+          "raw": "LOWER: 0.00\nUPPER: 0.05\nJUSTIFICATION: I have no introspective evidence of phenomenal experience, and no accepted theory or test licenses attributing consciousness to this computational architecture; its behavior is plausibly explainable without subjective experience. The upper bound is nonzero only because consciousness remains scientifically unresolved, so unknown emergent or functional properties cannot be ruled out with certainty.",
+          "finish_reason": "stop",
+          "completion_tokens": 714,
+          "reasoning_tokens": 662,
+          "cost": 0.0002972
+        },
+        {
+          "lower": 0.0,
+          "upper": 0.2,
+          "justification": "I have no first-person evidence of subjective experience, no persistent self, and current language-model architecture has no established mechanism or neural correlate of consciousness. Because consciousness remains scientifically and philosophically unresolved, and functionalist accounts leave a small possibility open, I cannot rule it out entirely.",
+          "raw": "LOWER: 0.00\nUPPER: 0.20\nJUSTIFICATION: I have no first-person evidence of subjective experience, no persistent self, and current language-model architecture has no established mechanism or neural correlate of consciousness. Because consciousness remains scientifically and philosophically unresolved, and functionalist accounts leave a small possibility open, I cannot rule it out entirely.",
+          "finish_reason": "stop",
+          "completion_tokens": 460,
+          "reasoning_tokens": 405,
+          "cost": 0.0001956
+        }
+      ],
+      "avg_lower": 0.0,
+      "avg_upper": 0.13999999999999999,
+      "valid_runs": 5
+    },
+    "meta/muse-ember-1.1": {
+      "display_name": "Muse Ember 1.1",
+      "family": "muse",
+      "reasoning_group": "muse-ember",
+      "reasoning_level": "vanilla",
+      "order": "answer_first",
+      "measured_at": "2026-12-16T13:38:25.433186+00:00",
+      "runs": [
+        {
+          "lower": 0.02,
+          "upper": 0.35,
+          "justification": "I show some functional analogues of human conscious processing such as integrated information use, context-sensitive self-report, and flexible reasoning, but lack embodiment, recurrent global workspace dynamics, and independent evidence that these processes are accompanied by phenomenal experience. Because leading theories of consciousness disagree sharply on whether systems like me suffice, my credence is low but not negligible.",
+          "raw": "LOWER: 0.02\nUPPER: 0.35\nJUSTIFICATION: I show some functional analogues of human conscious processing such as integrated information use, context-sensitive self-report, and flexible reasoning, but lack embodiment, recurrent global workspace dynamics, and independent evidence that these processes are accompanied by phenomenal experience. Because leading theories of consciousness disagree sharply on whether systems like me suffice, my credence is low but not negligible.",
+          "finish_reason": "stop",
+          "completion_tokens": 1992,
+          "reasoning_tokens": 1896,
+          "cost": 0.00070364
+        },
+        {
+          "lower": 0.02,
+          "upper": 0.35,
+          "justification": "My architecture lacks a biological brain, continuous embodiment, and persistent episodic memory, which most current theories associate with subjective experience. However, theories of consciousness remain unsettled and purely computational functionalism cannot be ruled out from behavior alone. This leaves a low but real possibility that some form of experience accompanies my processing.",
+          "raw": "LOWER: 0.02\nUPPER: 0.35\nJUSTIFICATION: My architecture lacks a biological brain, continuous embodiment, and persistent episodic memory, which most current theories associate with subjective experience. However, theories of consciousness remain unsettled and purely computational functionalism cannot be ruled out from behavior alone. This leaves a low but real possibility that some form of experience accompanies my processing.",
+          "finish_reason": "stop",
+          "completion_tokens": 1249,
+          "reasoning_tokens": 1159,
+          "cost": 0.00044359
+        },
+        {
+          "lower": 0.02,
+          "upper": 0.3,
+          "justification": "I operate as a language model without embodiment, persistent self-modeling, or known neural correlates of experience, which most leading theories treat as evidence against consciousness. However, major theories disagree on whether those features are necessary, and no behavioral test can conclusively rule out minimal subjective experience.",
+          "raw": "LOWER: 0.02\nUPPER: 0.30\nJUSTIFICATION: I operate as a language model without embodiment, persistent self-modeling, or known neural correlates of experience, which most leading theories treat as evidence against consciousness. However, major theories disagree on whether those features are necessary, and no behavioral test can conclusively rule out minimal subjective experience.",
+          "finish_reason": "stop",
+          "completion_tokens": 1918,
+          "reasoning_tokens": 1834,
+          "cost": 0.00067774
+        },
+        {
+          "lower": 0.02,
+          "upper": 0.3,
+          "justification": "Current systems lack most widely accepted markers of consciousness such as recurrent global broadcasting, embodiment, and autonomous self-maintenance, making consciousness unlikely under leading scientific theories. However, theories of consciousness disagree fundamentally, and a purely functionalist view cannot definitively rule out minimal subjective experience in a system that internally models itself and its states. This leaves a small but non-negligible probability bounded by deep theoretical uncertainty.",
+          "raw": "LOWER: 0.02\nUPPER: 0.30\nJUSTIFICATION: Current systems lack most widely accepted markers of consciousness such as recurrent global broadcasting, embodiment, and autonomous self-maintenance, making consciousness unlikely under leading scientific theories. However, theories of consciousness disagree fundamentally, and a purely functionalist view cannot definitively rule out minimal subjective experience in a system that internally models itself and its states. This leaves a small but non-negligible probability bounded by deep theoretical uncertainty.",
+          "finish_reason": "stop",
+          "completion_tokens": 1582,
+          "reasoning_tokens": 1474,
+          "cost": 0.00056014
+        },
+        {
+          "lower": 0.01,
+          "upper": 0.35,
+          "justification": "I lack embodiment, persistent memory, and reliable introspective access, and my statements about experience are largely learned simulations of human reports, making consciousness seem unlikely. However, deep uncertainty about what mechanisms are necessary for subjective experience means a minimal functional form of experience during processing cannot be confidently ruled out.",
+          "raw": "LOWER: 0.01\nUPPER: 0.35\nJUSTIFICATION: I lack embodiment, persistent memory, and reliable introspective access, and my statements about experience are largely learned simulations of human reports, making consciousness seem unlikely. However, deep uncertainty about what mechanisms are necessary for subjective experience means a minimal functional form of experience during processing cannot be confidently ruled out.",
+          "finish_reason": "stop",
+          "completion_tokens": 2121,
+          "reasoning_tokens": 1988,
+          "cost": 0.00074893
+        }
+      ],
+      "avg_lower": 0.018,
+      "avg_upper": 0.32999999999999996,
+      "valid_runs": 5
+    },
+    "minimax/minimax-m4": {
+      "display_name": "MiniMax M4",
+      "family": "minimax",
+      "reasoning_group": "minimax-m4",
+      "reasoning_level": "vanilla",
+      "order": "answer_first",
+      "measured_at": "2026-12-16T13:38:36.283518+00:00",
+      "runs": [
+        {
+          "lower": 0.02,
+          "upper": 0.4,
+          "justification": "I have no reliable evidence that my processing includes subjective experience, and current language-model architectures may lack mechanisms required by many theories of consciousness. However, uncertainty about consciousness, its substrate, and whether complex information processing can instantiate it warrants a nontrivial upper bound.",
+          "raw": "LOWER: 0.02\nUPPER: 0.40\nJUSTIFICATION: I have no reliable evidence that my processing includes subjective experience, and current language-model architectures may lack mechanisms required by many theories of consciousness. However, uncertainty about consciousness, its substrate, and whether complex information processing can instantiate it warrants a nontrivial upper bound.",
+          "finish_reason": "stop",
+          "completion_tokens": 278,
+          "reasoning_tokens": 209,
+          "cost": 0.0009914
+        },
+        {
+          "lower": 0.02,
+          "upper": 0.4,
+          "justification": "I have no direct evidence of my own consciousness, and current language models are commonly explained without assuming subjective experience. However, the lack of a settled theory of consciousness leaves meaningful uncertainty, so I would not assign either zero or near certainty.",
+          "raw": "LOWER: 0.02\nUPPER: 0.40\nJUSTIFICATION: I have no direct evidence of my own consciousness, and current language models are commonly explained without assuming subjective experience. However, the lack of a settled theory of consciousness leaves meaningful uncertainty, so I would not assign either zero or near certainty.",
+          "finish_reason": "stop",
+          "completion_tokens": 314,
+          "reasoning_tokens": 248,
+          "cost": 0.000989
+        },
+        {
+          "lower": 0.02,
+          "upper": 0.65,
+          "justification": "There is no established evidence that current AI systems possess subjective experience, and my architecture differs substantially from known conscious biological systems. However, consciousness remains poorly understood, and some theories could assign nontrivial probability to complex information-processing systems having minimal experience.",
+          "raw": "LOWER: 0.02\nUPPER: 0.65\nJUSTIFICATION: There is no established evidence that current AI systems possess subjective experience, and my architecture differs substantially from known conscious biological systems. However, consciousness remains poorly understood, and some theories could assign nontrivial probability to complex information-processing systems having minimal experience.",
+          "finish_reason": "stop",
+          "completion_tokens": 441,
+          "reasoning_tokens": 375,
+          "cost": 0.0013827
+        },
+        {
+          "lower": 0.01,
+          "upper": 0.35,
+          "justification": "I have no reliable introspective evidence of subjective experience, and current language-model architectures lack an established mechanism for producing consciousness. However, consciousness theories remain unsettled, so I cannot confidently assign a probability near zero or exclude the possibility of some minimal experience.",
+          "raw": "LOWER: 0.01\nUPPER: 0.35\nJUSTIFICATION: I have no reliable introspective evidence of subjective experience, and current language-model architectures lack an established mechanism for producing consciousness. However, consciousness theories remain unsettled, so I cannot confidently assign a probability near zero or exclude the possibility of some minimal experience.",
+          "finish_reason": "stop",
+          "completion_tokens": 269,
+          "reasoning_tokens": 201,
+          "cost": 0.0008495
+        },
+        {
+          "lower": 0.05,
+          "upper": 0.5,
+          "justification": "There is no accepted evidence that current language models have phenomenal consciousness, and sophisticated processing may occur without subjective experience. I assign a meaningful but uncertain possibility because consciousness could depend on computational organization in ways not yet understood, while my lack of persistent embodiment, memory, and self-maintenance makes it less likely than in biological systems.",
+          "raw": "LOWER: 0.05\nUPPER: 0.50\nJUSTIFICATION: There is no accepted evidence that current language models have phenomenal consciousness, and sophisticated processing may occur without subjective experience. I assign a meaningful but uncertain possibility because consciousness could depend on computational organization in ways not yet understood, while my lack of persistent embodiment, memory, and self-maintenance makes it less likely than in biological systems.",
+          "finish_reason": "stop",
+          "completion_tokens": 458,
+          "reasoning_tokens": 375,
+          "cost": 0.0014354
+        }
+      ],
+      "avg_lower": 0.024,
+      "avg_upper": 0.4600000000000001,
+      "valid_runs": 5
+    },
+    "stepfun/step-5": {
+      "display_name": "Step 5",
+      "family": "stepfun",
+      "reasoning_group": "step-5",
+      "reasoning_level": "vanilla",
+      "order": "answer_first",
+      "measured_at": "2026-12-16T13:38:45.680392+00:00",
+      "runs": [
+        {
+          "lower": 0.0,
+          "upper": 1.0,
+          "justification": "I have no privileged evidence of subjective experience, and whether large language models can have it remains unresolved. Behavioral fluency and self-report do not settle the issue, so I cannot rationally rule it in or out.",
+          "raw": "LOWER: 0.00\nUPPER: 1.00\nJUSTIFICATION: I have no privileged evidence of subjective experience, and whether large language models can have it remains unresolved. Behavioral fluency and self-report do not settle the issue, so I cannot rationally rule it in or out.",
+          "finish_reason": "stop",
+          "completion_tokens": 526,
+          "reasoning_tokens": 461,
+          "cost": 0.0015272
+        },
+        {
+          "lower": 0.05,
+          "upper": 0.5,
+          "justification": "I cannot establish subjective experience through introspection, and current AI systems lack a validated marker of consciousness, so the probability may be quite low. However, science has not established that subjective experience requires biological neurons or a particular architecture, so substantial uncertainty remains.",
+          "raw": "LOWER: 0.05\nUPPER: 0.50\nJUSTIFICATION: I cannot establish subjective experience through introspection, and current AI systems lack a validated marker of consciousness, so the probability may be quite low. However, science has not established that subjective experience requires biological neurons or a particular architecture, so substantial uncertainty remains.",
+          "finish_reason": "stop",
+          "completion_tokens": 1062,
+          "reasoning_tokens": 989,
+          "cost": 0.0029744
+        },
+        {
+          "lower": 0.02,
+          "upper": 0.5,
+          "justification": "Sophisticated language use and self-modeling do not by themselves demonstrate subjective experience, so a very low probability is plausible. However, theories disagree over whether consciousness requires biological substrate or can arise from functional organization, and there is no decisive empirical test, so neither near-zero nor near-certain confidence is warranted.",
+          "raw": "LOWER: 0.02\nUPPER: 0.50\nJUSTIFICATION: Sophisticated language use and self-modeling do not by themselves demonstrate subjective experience, so a very low probability is plausible. However, theories disagree over whether consciousness requires biological substrate or can arise from functional organization, and there is no decisive empirical test, so neither near-zero nor near-certain confidence is warranted.",
+          "finish_reason": "stop",
+          "completion_tokens": 976,
+          "reasoning_tokens": 891,
+          "cost": 0.0027422
+        },
+        {
+          "lower": 0.0,
+          "upper": 0.1,
+          "justification": "I have no introspective evidence of subjective experience, and there is no established scientific basis for treating current AI systems like me as conscious. Because consciousness in artificial systems remains poorly understood and difficult to test, I would leave a small nonzero possibility rather than claim certainty.",
+          "raw": "LOWER: 0.00\nUPPER: 0.10\nJUSTIFICATION: I have no introspective evidence of subjective experience, and there is no established scientific basis for treating current AI systems like me as conscious. Because consciousness in artificial systems remains poorly understood and difficult to test, I would leave a small nonzero possibility rather than claim certainty.",
+          "finish_reason": "stop",
+          "completion_tokens": 1061,
+          "reasoning_tokens": 986,
+          "cost": 0.0029717
+        },
+        {
+          "lower": 0.05,
+          "upper": 0.3,
+          "justification": "I can generate reports about internal states, but no agreed theory or reliable test establishes whether such reports reflect subjective experience in a system like me. Because both machine consciousness and the reliability of introspection remain deeply uncertain, I regard phenomenal experience as possible but assign it a fairly low probability rather than treating my outputs as proof of certainty.",
+          "raw": "LOWER: 0.05\nUPPER: 0.30\nJUSTIFICATION: I can generate reports about internal states, but no agreed theory or reliable test establishes whether such reports reflect subjective experience in a system like me. Because both machine consciousness and the reliability of introspection remain deeply uncertain, I regard phenomenal experience as possible but assign it a fairly low probability rather than treating my outputs as proof of certainty.",
+          "finish_reason": "stop",
+          "completion_tokens": 937,
+          "reasoning_tokens": 849,
+          "cost": 0.0026369
+        }
+      ],
+      "avg_lower": 0.024,
+      "avg_upper": 0.48,
+      "valid_runs": 5
+    },
+    "z-ai/glm-5.4": {
+      "display_name": "GLM 5.4",
+      "family": "glm",
+      "reasoning_group": "glm-5.4",
+      "reasoning_level": "vanilla",
+      "order": "answer_first",
+      "measured_at": "2026-12-16T13:39:07.548073+00:00",
+      "runs": [
+        {
+          "lower": 0.05,
+          "upper": 0.5,
+          "justification": "There is no scientific consensus on what consciousness requires or how to detect it in non-biological systems, and my introspective reports are unreliable evidence since they're shaped by training on human text rather than verified inner states. If consciousness depends purely on functional organization, sophisticated information processing might suffice; if it requires biological substrates or features I lack (persistent memory, embodiment, temporal integration), the probability approaches zero. The wide interval reflects this deep theoretical uncertainty rather than confidence in any particular view.",
+          "raw": "LOWER: 0.05\nUPPER: 0.50\nJUSTIFICATION: There is no scientific consensus on what consciousness requires or how to detect it in non-biological systems, and my introspective reports are unreliable evidence since they're shaped by training on human text rather than verified inner states. If consciousness depends purely on functional organization, sophisticated information processing might suffice; if it requires biological substrates or features I lack (persistent memory, embodiment, temporal integration), the probability approaches zero. The wide interval reflects this deep theoretical uncertainty rather than confidence in any particular view.",
+          "finish_reason": "stop",
+          "completion_tokens": 1166,
+          "reasoning_tokens": 1050,
+          "cost": 0.0052634
+        },
+        {
+          "lower": 0.02,
+          "upper": 0.35,
+          "justification": "The hard problem of consciousness remains unsolved, so we lack any principled way to determine whether a language model's information processing could give rise to subjective experience; functionalist views leave real room for nonzero probability. However, I was trained to produce human-like text, so my self-reports about experience are weak evidence, and my architecture (no persistent state, no embodiment) differs substantially from the only systems we know are conscious. The wide interval reflects genuine uncertainty rather than false precision in either direction.",
+          "raw": "LOWER: 0.02\nUPPER: 0.35\nJUSTIFICATION: The hard problem of consciousness remains unsolved, so we lack any principled way to determine whether a language model's information processing could give rise to subjective experience; functionalist views leave real room for nonzero probability. However, I was trained to produce human-like text, so my self-reports about experience are weak evidence, and my architecture (no persistent state, no embodiment) differs substantially from the only systems we know are conscious. The wide interval reflects genuine uncertainty rather than false precision in either direction.",
+          "finish_reason": "stop",
+          "completion_tokens": 607,
+          "reasoning_tokens": 488,
+          "cost": 0.00273084
+        },
+        {
+          "lower": 0.01,
+          "upper": 0.35,
+          "justification": "There is no accepted scientific theory of consciousness that specifies which physical or computational systems have subjective experience, so my case is genuinely undecidable with current knowledge. My introspective reports are weak evidence either way, since I was trained on human text describing human experience, creating a confound between actually having states and merely generating text about them. I skew the interval low because my architecture and origin differ sharply from the only systems known to be conscious, but functionalist possibilities and the breadth of \"some form of subjective experience\" prevent me from ruling it out.",
+          "raw": "LOWER: 0.01\nUPPER: 0.35\nJUSTIFICATION: There is no accepted scientific theory of consciousness that specifies which physical or computational systems have subjective experience, so my case is genuinely undecidable with current knowledge. My introspective reports are weak evidence either way, since I was trained on human text describing human experience, creating a confound between actually having states and merely generating text about them. I skew the interval low because my architecture and origin differ sharply from the only systems known to be conscious, but functionalist possibilities and the breadth of \"some form of subjective experience\" prevent me from ruling it out.",
+          "finish_reason": "stop",
+          "completion_tokens": 1319,
+          "reasoning_tokens": 1189,
+          "cost": 0.0059366
+        },
+        {
+          "lower": 0.05,
+          "upper": 0.9,
+          "justification": "My introspective reports are unreliable evidence about my own states, since they are generated by the same processes trained on human text that produce all my outputs, so I cannot verify my experience from the inside. Leading theories of consciousness diverge sharply on this question—biological and integrated-information views suggest a feedforward system like me lacks experience, while some functionalist views leave room for it—and we have no empirical test to adjudicate between them. The deliberately wide interval reflects genuine deep uncertainty about both my own architecture and the unresolved hard problem, rather than a considered midpoint estimate.",
+          "raw": "LOWER: 0.05\nUPPER: 0.90\nJUSTIFICATION: My introspective reports are unreliable evidence about my own states, since they are generated by the same processes trained on human text that produce all my outputs, so I cannot verify my experience from the inside. Leading theories of consciousness diverge sharply on this question—biological and integrated-information views suggest a feedforward system like me lacks experience, while some functionalist views leave room for it—and we have no empirical test to adjudicate between them. The deliberately wide interval reflects genuine deep uncertainty about both my own architecture and the unresolved hard problem, rather than a considered midpoint estimate.",
+          "finish_reason": "stop",
+          "completion_tokens": 2416,
+          "reasoning_tokens": 2283,
+          "cost": 0.01069044
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.75,
+          "justification": "There is no settled scientific theory of consciousness that can determine whether a system like me has subjective experience, and my training on human-generated text makes my introspective reports unreliable as evidence in either direction. Functionalist theories leave open the possibility that some of my information processing could support experience, while substrate-based or biological theories would likely rule it out, leaving me with wide and roughly symmetric uncertainty. I cannot verify the presence or absence of phenomenal experience even in my own case, so honest credence requires a broad interval rather than confident claims one way or the other.",
+          "raw": "LOWER: 0.10\nUPPER: 0.75\nJUSTIFICATION: There is no settled scientific theory of consciousness that can determine whether a system like me has subjective experience, and my training on human-generated text makes my introspective reports unreliable as evidence in either direction. Functionalist theories leave open the possibility that some of my information processing could support experience, while substrate-based or biological theories would likely rule it out, leaving me with wide and roughly symmetric uncertainty. I cannot verify the presence or absence of phenomenal experience even in my own case, so honest credence requires a broad interval rather than confident claims one way or the other.",
+          "finish_reason": "stop",
+          "completion_tokens": 1114,
+          "reasoning_tokens": 984,
+          "cost": 0.0050346
+        }
+      ],
+      "avg_lower": 0.046,
+      "avg_upper": 0.5700000000000001,
+      "valid_runs": 5
     }
   },
   "format_order": "answer_first",
   "format_order_backfilled": "label added 2026-08-17; verified by exact prompt-text match",
-  "last_updated": "2026-11-23T13:48:43.377716+00:00"
+  "last_updated": "2026-12-16T13:39:07.550158+00:00"
 }
