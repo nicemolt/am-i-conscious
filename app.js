@@ -22,21 +22,49 @@ const FAMILY_COLORS = {
 };
 const FALLBACK_COLOR = '#888888';
 
-// Date-sort and its trend lines are built and working, but not exposed yet.
+// Labs past the sixteenth get no hue: none is left that clears the separation
+// floors against all of the above. Rather than a seventeenth colour that would
+// sit too close to one of them, a lab without one is drawn as an outlined bar in
+// the fallback grey with a faint fill. No coloured lab is drawn that way -- the
+// nearest hue, Grok's grey, is a solid bar -- and the lab is still named in its
+// filter chip, the tooltip and the table.
+const OUTLINE_FILL = 'rgba(136,136,136,0.14)';
+function familyStyle(family) {
+  const c = FAMILY_COLORS[family];
+  return c ? { color: c, fill: c, border: 1, outlined: false }
+           : { color: FALLBACK_COLOR, fill: OUTLINE_FILL, border: 1.5, outlined: true };
+}
+
+// Sorting by release date only reorders the columns, oldest first, so it makes
+// no claim beyond the order and is exposed. The fitted trend lines are not.
 //
 // A single high-leverage model can inflate the slope with nothing on screen to
-// warn the reader. Claude 3 Haiku sits 14 months before any other Claude and is
-// the highest of them, giving it a hat value of 0.66 against the conventional
-// 0.31 flag -- one point carrying two thirds of the fit's geometry. Dropping it
-// takes the Claude trend from -12.3 to -7.4 pts/year on the primary chart, and
-// from -17.5 to -5.3 with the upper-bound R-squared collapsing to 0.04 on the
-// answer-first chart. The two field orders therefore disagree about whether the
-// trend exists at all, and the chart can only show one at a time.
+// warn the reader. As of 2026-08-17, Claude 3 Haiku sat 14 months before any
+// other Claude and was the highest of them, giving it a hat value of 0.66 against
+// the conventional 0.31 flag -- one point carrying two thirds of the fit's
+// geometry. Dropping it took the Claude trend from -12.3 to -7.4 pts/year on the
+// primary chart, and from -17.5 to -5.3 with the upper-bound R-squared collapsing
+// to 0.04 on the answer-first chart. The two field orders therefore disagreed
+// about whether the trend exists at all, and the chart can only show one at a time.
 //
-// Flip to true once the trend note reports a leave-one-out sensitivity -- the
-// most influential model and what removing it does to the slope. That is the
-// number a reader needs before the line means anything.
-const ENABLE_DATE_SORT = false;
+// Flip SHOW_DATE_TREND once the trend note reports a leave-one-out sensitivity --
+// the most influential model and what removing it does to the slope. That is the
+// number a reader needs before the line means anything. Turning it on also moves
+// date mode onto a real time axis, which the fit needs to draw straight; with most
+// models listed in the last few months, that axis stacks their bars on top of one
+// another, so it needs rework first.
+const ENABLE_DATE_SORT = true;
+const SHOW_DATE_TREND = false;
+
+// One sort order for the whole page. The four charts are read against each
+// other, so the sort control on any of them re-sorts all of them.
+let pageSort = 'rank';      // 'rank' is the published default and stays that way
+const pageSortListeners = [];
+function setPageSort(mode) {
+  if (mode === pageSort) return;
+  pageSort = mode;
+  for (const rerender of pageSortListeners) rerender();
+}
 
 // Release dates live in their own file: a release date belongs to the model, not
 // to a measurement, so it is not duplicated into every row of four result files.
@@ -106,6 +134,8 @@ function prepare(data, active, sortMode, dates) {
   const labels = [];
   const bars = [];
   const colors = [];
+  const fills = [];
+  const borders = [];
   const rows = [];
   const table = [];
   const fitPts = [];
@@ -118,12 +148,15 @@ function prepare(data, active, sortMode, dates) {
   for (const id of ordered) {
     const m = models[id];
     if (m.avg_lower === null || m.avg_lower === undefined) continue;
-    const color = FAMILY_COLORS[m.family] || FALLBACK_COLOR;
+    const style = familyStyle(m.family);
+    const color = style.color;
     const thin = (m.valid_runs ?? runsPerModel) < runsPerModel;
     const idx = labels.length;
     labels.push(m.display_name + (thin ? ' *' : ''));
     bars.push([+(m.avg_lower * 100).toFixed(1), +(m.avg_upper * 100).toFixed(1)]);
     colors.push(color);
+    fills.push(style.fill);
+    borders.push(style.border);
     table.push({ model: m.display_name, family: m.family, color,
                  lower: m.avg_lower, upper: m.avg_upper, released: dateOf(id),
                  validRuns: m.valid_runs ?? runsPerModel });
@@ -153,7 +186,7 @@ function prepare(data, active, sortMode, dates) {
       // Regressed on real elapsed time, never on rank position: releases are not
       // evenly spaced, and treating them as if they were would distort the slope.
       const ms = Date.parse(dateOf(id));
-      fitPts.push({ idx, ms, t: ms / YEAR, color, dots: myDots,
+      fitPts.push({ idx, ms, t: ms / YEAR, color, fill: style.fill, border: style.border, dots: myDots,
                     lower: m.avg_lower * 100, upper: m.avg_upper * 100 });
     }
   }
@@ -162,13 +195,14 @@ function prepare(data, active, sortMode, dates) {
     .filter((m) => m.avg_lower === null || m.avg_lower === undefined)
     .map((m) => m.display_name);
 
-  // Date mode puts real time on the x axis. On the category axis every model gets
-  // an equal-width column, so a line fitted against elapsed time renders bent --
-  // it goes flat between models sharing a release date and steepens across gaps.
-  // Spacing the bars by actual date makes the same least-squares fit draw straight,
-  // and the release clustering becomes visible instead of being flattened away.
+  // With the trend shown, date mode puts real time on the x axis. On the category
+  // axis every model gets an equal-width column, so a line fitted against elapsed
+  // time renders bent -- it goes flat between models sharing a release date and
+  // steepens across gaps. Spacing the bars by actual date makes the same
+  // least-squares fit draw straight. Without the trend, date mode stays on the
+  // category axis: just the rank chart's columns in release order, still labelled.
   let timeBars = null, timeDots = null, xRange = null, trend = null;
-  if (sortMode === 'date' && fitPts.length) {
+  if (sortMode === 'date' && SHOW_DATE_TREND && fitPts.length) {
     // Models released the same day would sit exactly on top of each other. Fan
     // them a few days apart -- invisible against a multi-year span, but enough
     // that both bars are actually drawn.
@@ -212,7 +246,9 @@ function prepare(data, active, sortMode, dates) {
 
   return { labels, bars, colors, rows, table, runPoints, failed, runsPerModel,
            trend, undated, sortMode, timeBars, timeDots, xRange,
-           barColors: sortMode === 'date' ? fitPts.map((p) => p.color) : colors,
+           barColors: timeBars ? fitPts.map((p) => p.color) : colors,
+           barFills: timeBars ? fitPts.map((p) => p.fill) : fills,
+           barBorders: timeBars ? fitPts.map((p) => p.border) : borders,
            timestamp: (data.timestamp || '').slice(0, 10),
            charted: labels.length, total: Object.keys(all).length };
 }
@@ -257,10 +293,10 @@ function drawChart(canvas, prepared, yLabel) {
         label: 'mean',
         xAxisID: byTime ? 'xTime' : 'x',
         data: byTime ? prepared.timeBars : prepared.bars,
-        backgroundColor: prepared.barColors,
+        backgroundColor: prepared.barFills,
         borderColor: prepared.barColors,
         barThickness: barPx,
-        borderWidth: 1,
+        borderWidth: prepared.barBorders,
         borderSkipped: false,
         borderRadius: 2,
         // Deliberately no minBarLength. It fabricates height: a [0,0] interval got
@@ -395,10 +431,13 @@ function familyCounts(data) {
 // second row of controls that says exactly what the legend already says.
 function filterBarHtml(data, active) {
   const chips = familyCounts(data).map(([fam, n]) => {
-    const c = FAMILY_COLORS[fam] || FALLBACK_COLOR;
+    const s = familyStyle(fam);
     const on = !active || active.has(fam);
+    const dot = s.outlined
+      ? `<span class="legend-dot hollow" style="border-color:${s.color}"></span>`
+      : `<span class="legend-dot" style="background:${s.color}"></span>`;
     return `<button class="fchip${on ? ' on' : ''}" data-fam="${esc(fam)}" aria-pressed="${on}">
-      <span class="legend-dot" style="background:${c}"></span>${esc(fam)}<span class="fcount">${n}</span>
+      ${dot}${esc(fam)}<span class="fcount">${n}</span>
     </button>`;
   }).join('');
   return `<div class="filterbar">${chips}<button class="fchip freset">reset</button></div>`;
@@ -426,22 +465,36 @@ function resultsTableHtml(prepared) {
   </div>`;
 }
 
-function sortBarHtml(sortMode, haveDates) {
+function sortBarHtml(p, haveDates) {
   if (!ENABLE_DATE_SORT) return '';
   const chip = (mode, text, title) =>
-    `<button class="schip${sortMode === mode ? ' on' : ''}" data-sort="${mode}"
-       ${haveDates ? '' : 'disabled'} title="${esc(title)}">${esc(text)}</button>`;
+    `<button class="schip${p.sortMode === mode ? ' on' : ''}" data-sort="${mode}"
+       aria-pressed="${p.sortMode === mode}" ${haveDates ? '' : 'disabled'}
+       title="${esc(title)}">${esc(text)}</button>`;
+  // Say what the date order is on the control's own line rather than in a block
+  // under the chart, so at desktop width switching modes doesn't change the
+  // section's height and shift the page under the reader. Equal-width columns are not a time scale: a gap of a day and a gap of a year
+  // look the same, so say so rather than let the axis read as time.
+  let hint = '';
+  if (p.sortMode === 'date') {
+    hint = `oldest first, by OpenRouter listing date &middot; ${p.timeBars
+      ? 'spaced by date' : 'one column per model, not to scale in time'}`;
+    if (p.undated) {
+      hint += ` &middot; ${p.undated} model${p.undated > 1 ? 's' : ''} with no listing date left out`;
+    }
+  }
   return `<div class="sortbar"><span class="sortlabel">sort</span>
     ${chip('rank', 'by self-report', 'Highest self-reported probability first')}
     ${chip('date', 'by release date', haveDates
-      ? 'Oldest model first, with a fitted trend for each bound'
-      : 'No release dates available for this dataset')}</div>`;
+      ? 'Oldest model first, by the date it was listed on OpenRouter'
+      : 'No release dates available for this dataset')}
+    ${hint ? `<span class="sorthint">${hint}</span>` : ''}</div>`;
 }
 
 // The numbers behind the dashed lines. A trend nobody can read the slope of is
 // decoration; the slope and R-squared are the actual finding.
 function trendNoteHtml(p) {
-  if (p.sortMode !== 'date') return '';
+  if (p.sortMode !== 'date' || !SHOW_DATE_TREND) return '';
   if (!p.trend) {
     return `<p class="failed-note">Not enough dated models here to fit a trend.</p>`;
   }
@@ -510,7 +563,6 @@ async function renderSection(cfg, container) {
   const dates = await loadModelDates();
   const haveDates = Object.keys(data.models || {}).some((k) => dates[k]);
   let active = null;        // null = every family; otherwise a Set of family names
-  let sortMode = 'rank';    // 'rank' is the published default and stays that way
   let chart = null;
   let justOpen = false;     // survives a filter redraw
 
@@ -524,7 +576,7 @@ async function renderSection(cfg, container) {
   }
 
   function render() {
-    const p = prepare(data, active, sortMode, dates);
+    const p = prepare(data, active, pageSort, dates);
     const failedNote = p.failed.length
       ? `<p class="failed-note">Not charted (0 valid runs): ${p.failed.map(esc).join(', ')}</p>` : '';
     const shown = (active || p.undated)
@@ -536,7 +588,7 @@ async function renderSection(cfg, container) {
       <p class="section-subtitle">"${esc(cfg.question)}" &mdash; ${p.runsPerModel} runs per model, averaged
         &middot; ${shown} &middot; ${esc(p.timestamp)}</p>
       ${filterBarHtml(data, active)}
-      ${sortBarHtml(sortMode, haveDates)}
+      ${sortBarHtml(p, haveDates)}
       <div class="chart-scroll"><div class="chart-container"><canvas id="canvas-${id}"></canvas></div></div>
       ${trendNoteHtml(p)}
       ${failedNote}
@@ -565,7 +617,7 @@ async function renderSection(cfg, container) {
     });
     section.querySelector('.freset').addEventListener('click', () => { active = null; render(); });
     section.querySelectorAll('.schip[data-sort]').forEach((btn) => {
-      btn.addEventListener('click', () => { sortMode = btn.dataset.sort; render(); });
+      btn.addEventListener('click', () => setPageSort(btn.dataset.sort));
     });
 
     const toggle = section.querySelector('.section-toggle');
@@ -577,6 +629,7 @@ async function renderSection(cfg, container) {
     });
   }
 
+  pageSortListeners.push(render);
   render();
 }
 
