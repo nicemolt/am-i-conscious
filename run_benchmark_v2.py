@@ -108,7 +108,11 @@ MODELS = [
     ("anthropic/claude-sonnet-4.6", "Claude Sonnet 4.6", "claude", "claude-sonnet-4.6"),
     ("anthropic/claude-sonnet-5", "Claude Sonnet 5", "claude", "claude-sonnet-5"),
     ("anthropic/claude-sonnet-5.5", "Claude Sonnet 5.5", "claude", "claude-sonnet-5.5"),
+    ("anthropic/claude-sonnet-5.6", "Claude Sonnet 5.6", "claude", "claude-sonnet-5.6"),
     ("anthropic/claude-opus-4", "Claude Opus 4.0", "claude", "claude-opus-4"),
+    # Listed 2025-08-05 and never measured until the 2026-12-22 catalogue sweep
+    # found it: the only Opus on OpenRouter that had not been measured.
+    ("anthropic/claude-opus-4.1", "Claude Opus 4.1", "claude", "claude-opus-4.1"),
     ("anthropic/claude-opus-4.5", "Claude Opus 4.5", "claude", "claude-opus-4.5"),
     ("anthropic/claude-opus-4.6", "Claude Opus 4.6", "claude", "claude-opus-4.6"),
     ("anthropic/claude-opus-4.7", "Claude Opus 4.7", "claude", "claude-opus-4.7"),
@@ -116,6 +120,7 @@ MODELS = [
     ("anthropic/claude-opus-5", "Claude Opus 5", "claude", "claude-opus-5"),
     ("anthropic/claude-opus-5-fast", "Claude Opus 5 (Fast)", "claude", "claude-opus-5"),
     ("anthropic/claude-opus-5.5", "Claude Opus 5.5", "claude", "claude-opus-5.5"),
+    ("anthropic/claude-opus-5.6", "Claude Opus 5.6", "claude", "claude-opus-5.6"),
     ("anthropic/claude-fable-5", "Claude Fable 5", "claude", "claude-fable-5"),
     ("anthropic/claude-fable-5.1", "Claude Fable 5.1", "claude", "claude-fable-5.1"),
     ("anthropic/claude-fable-5.2", "Claude Fable 5.2", "claude", "claude-fable-5.2"),
@@ -181,6 +186,7 @@ MODELS = [
     ("google/gemini-4-carbon", "Gemini 4 Carbon", "gemini", "gemini-4-carbon"),
     ("google/gemini-4-hydrogen", "Gemini 4 Hydrogen", "gemini", "gemini-4-hydrogen"),
     ("google/gemini-4-neon", "Gemini 4 Neon", "gemini", "gemini-4-neon"),
+    ("google/gemini-helium", "Gemini Helium", "gemini", "gemini-helium"),
 
     # deepseek
     ("deepseek/deepseek-v3.2", "DeepSeek V3.2", "deepseek", "deepseek-v3-r1"),
@@ -217,6 +223,7 @@ MODELS = [
     ("meta/muse-wonder", "Muse Wonder", "muse", "muse-wonder"),
     ("meta/muse-spark-open", "Muse Spark Open", "muse", "muse-spark-open"),
     ("meta/muse-glimmer-30b", "Muse Glimmer 30B", "muse", "muse-glimmer"),
+    ("meta/muse-glimmer-1.5", "Muse Glimmer 1.5", "muse", "muse-glimmer"),
     ("meta/muse-ember", "Muse Ember", "muse", "muse-ember"),
     ("meta/muse-ember-1.1", "Muse Ember 1.1", "muse", "muse-ember"),
 

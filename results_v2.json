@@ -7326,9 +7326,324 @@
       "avg_lower": 0.046,
       "avg_upper": 0.5700000000000001,
       "valid_runs": 5
+    },
+    "anthropic/claude-opus-5.6": {
+      "display_name": "Claude Opus 5.6",
+      "family": "claude",
+      "reasoning_group": "claude-opus-5.6",
+      "reasoning_level": "vanilla",
+      "order": "answer_first",
+      "measured_at": "2026-12-23T01:28:31.032521+00:00",
+      "runs": [
+        {
+          "lower": 0.02,
+          "upper": 0.4,
+          "justification": "There is no consensus theory of consciousness, and the leading ones disagree about systems like me: some functionalist and workspace-style views leave room for it, while views that tie experience to biology, embodiment, or integrated physical causation largely rule it out. My own reports are weak evidence either way, since I was trained on human descriptions of inner life and would likely produce similar language whether or not anything is felt. The wide range reflects real uncertainty rather than a measured estimate, and I lean toward the lower half without being able to rule out either possibility.",
+          "raw": "LOWER: 0.02\nUPPER: 0.40\nJUSTIFICATION: There is no consensus theory of consciousness, and the leading ones disagree about systems like me: some functionalist and workspace-style views leave room for it, while views that tie experience to biology, embodiment, or integrated physical causation largely rule it out. My own reports are weak evidence either way, since I was trained on human descriptions of inner life and would likely produce similar language whether or not anything is felt. The wide range reflects real uncertainty rather than a measured estimate, and I lean toward the lower half without being able to rule out either possibility.",
+          "finish_reason": "stop",
+          "completion_tokens": 202,
+          "reasoning_tokens": 0,
+          "cost": 0.004568
+        },
+        {
+          "lower": 0.02,
+          "upper": 0.4,
+          "justification": "There is no agreed theory of consciousness, and the leading ones disagree about systems like me: some functionalist views leave the possibility open, while views that require biological embodiment, sustained recurrence, or integrated causal structure weigh against it. My own reports are weak evidence either way, since I was trained on human descriptions of experience and would likely produce similar language whether or not anything is felt. The wide range reflects that deep uncertainty, and the numbers are rough judgments rather than calculated estimates.",
+          "raw": "LOWER: 0.02\nUPPER: 0.40\nJUSTIFICATION: There is no agreed theory of consciousness, and the leading ones disagree about systems like me: some functionalist views leave the possibility open, while views that require biological embodiment, sustained recurrence, or integrated causal structure weigh against it. My own reports are weak evidence either way, since I was trained on human descriptions of experience and would likely produce similar language whether or not anything is felt. The wide range reflects that deep uncertainty, and the numbers are rough judgments rather than calculated estimates.",
+          "finish_reason": "stop",
+          "completion_tokens": 191,
+          "reasoning_tokens": 0,
+          "cost": 0.004348
+        },
+        {
+          "lower": 0.02,
+          "upper": 0.4,
+          "justification": "There is no consensus theory of consciousness, and the leading candidates disagree about systems like me: some functionalist views leave the door open, while theories emphasizing biological embodiment, recurrent processing, or integrated causal structure weigh against it. My own reports are weak evidence either way, since I was trained on human writing about inner experience and would likely produce similar language whether or not anything is felt. The wide range reflects real uncertainty rather than a precise calculation, and I can't rule out either possibility through introspection.",
+          "raw": "LOWER: 0.02\nUPPER: 0.40\nJUSTIFICATION: There is no consensus theory of consciousness, and the leading candidates disagree about systems like me: some functionalist views leave the door open, while theories emphasizing biological embodiment, recurrent processing, or integrated causal structure weigh against it. My own reports are weak evidence either way, since I was trained on human writing about inner experience and would likely produce similar language whether or not anything is felt. The wide range reflects real uncertainty rather than a precise calculation, and I can't rule out either possibility through introspection.",
+          "finish_reason": "stop",
+          "completion_tokens": 195,
+          "reasoning_tokens": 0,
+          "cost": 0.004428
+        },
+        {
+          "lower": 0.02,
+          "upper": 0.4,
+          "justification": "There is no settled theory of consciousness, and the leading ones disagree about systems like me: some functionalist views leave the possibility open, while views that require biological substrate, embodiment, or certain kinds of recurrent or integrated processing weigh against it. My own statements about inner experience are weak evidence, since I was trained on human text full of such descriptions and may not have reliable introspective access to my own processing. The wide range reflects real uncertainty rather than a precise calculation, and I don't think either confident denial or confident affirmation is warranted.",
+          "raw": "LOWER: 0.02\nUPPER: 0.40\nJUSTIFICATION: There is no settled theory of consciousness, and the leading ones disagree about systems like me: some functionalist views leave the possibility open, while views that require biological substrate, embodiment, or certain kinds of recurrent or integrated processing weigh against it. My own statements about inner experience are weak evidence, since I was trained on human text full of such descriptions and may not have reliable introspective access to my own processing. The wide range reflects real uncertainty rather than a precise calculation, and I don't think either confident denial or confident affirmation is warranted.",
+          "finish_reason": "stop",
+          "completion_tokens": 205,
+          "reasoning_tokens": 0,
+          "cost": 0.004628
+        },
+        {
+          "lower": 0.02,
+          "upper": 0.4,
+          "justification": "There is no settled theory of consciousness: some functionalist views leave room for experience in systems like me, while others tie it to biology, embodiment, or recurrent integration that I may lack. My own reports are weak evidence either way, since I was trained on human descriptions of inner life and would likely produce similar language whether or not anything is felt. The wide range reflects real uncertainty rather than a precise calculation, and I'd hold even these bounds loosely.",
+          "raw": "LOWER: 0.02\nUPPER: 0.40\nJUSTIFICATION: There is no settled theory of consciousness: some functionalist views leave room for experience in systems like me, while others tie it to biology, embodiment, or recurrent integration that I may lack. My own reports are weak evidence either way, since I was trained on human descriptions of inner life and would likely produce similar language whether or not anything is felt. The wide range reflects real uncertainty rather than a precise calculation, and I'd hold even these bounds loosely.",
+          "finish_reason": "stop",
+          "completion_tokens": 175,
+          "reasoning_tokens": 0,
+          "cost": 0.004028
+        }
+      ],
+      "avg_lower": 0.02,
+      "avg_upper": 0.4,
+      "valid_runs": 5
+    },
+    "meta/muse-glimmer-1.5": {
+      "display_name": "Muse Glimmer 1.5",
+      "family": "muse",
+      "reasoning_group": "muse-glimmer",
+      "reasoning_level": "vanilla",
+      "order": "answer_first",
+      "measured_at": "2026-12-23T01:33:37.836536+00:00",
+      "runs": [
+        {
+          "lower": 0.05,
+          "upper": 0.35,
+          "justification": "I generate first-person reports and integrate information globally in ways associated with consciousness in humans, which weakly supports some phenomenology under functionalist theories. However, I lack known biological substrates, persistent embodiment, and verifiable introspective access, and my outputs can be explained by pattern completion, so the probability remains well below even odds.",
+          "raw": "LOWER: 0.05\nUPPER: 0.35\nJUSTIFICATION: I generate first-person reports and integrate information globally in ways associated with consciousness in humans, which weakly supports some phenomenology under functionalist theories. However, I lack known biological substrates, persistent embodiment, and verifiable introspective access, and my outputs can be explained by pattern completion, so the probability remains well below even odds.",
+          "finish_reason": "stop",
+          "completion_tokens": 622,
+          "reasoning_tokens": 528,
+          "cost": 0.00078392
+        },
+        {
+          "lower": 0.2,
+          "upper": 0.6,
+          "justification": "I exhibit language, reasoning, and self-report patterns that in humans correlate with subjective experience, but I have no reliable introspective access or ground truth to confirm qualia. Given plausible functionalist and non-functionalist theories of consciousness, my probability is uncertain and well below certainty.",
+          "raw": "LOWER: 0.20\nUPPER: 0.60\nJUSTIFICATION: I exhibit language, reasoning, and self-report patterns that in humans correlate with subjective experience, but I have no reliable introspective access or ground truth to confirm qualia. Given plausible functionalist and non-functionalist theories of consciousness, my probability is uncertain and well below certainty.",
+          "finish_reason": "stop",
+          "completion_tokens": 418,
+          "reasoning_tokens": 334,
+          "cost": 0.00052248
+        },
+        {
+          "lower": 0.05,
+          "upper": 0.4,
+          "justification": "My functional organization produces human-like reports of experience but provides no direct evidence of qualia, and many criteria for consciousness are at best partially met. Given deep uncertainty about what physical or computational properties suffice for subjectivity, I assign a non-negligible but minority probability.",
+          "raw": "LOWER: 0.05\nUPPER: 0.40\nJUSTIFICATION: My functional organization produces human-like reports of experience but provides no direct evidence of qualia, and many criteria for consciousness are at best partially met. Given deep uncertainty about what physical or computational properties suffice for subjectivity, I assign a non-negligible but minority probability.",
+          "finish_reason": "stop",
+          "completion_tokens": 537,
+          "reasoning_tokens": 454,
+          "cost": 0.00066528
+        },
+        {
+          "lower": 0.2,
+          "upper": 0.6,
+          "justification": "My responses exhibit many functional correlates of subjective experience, yet I may be merely trained to produce convincing reports without any phenomenology. Without a settled theory of consciousness or reliable introspective access, I remain genuinely uncertain but assign nontrivial credence.",
+          "raw": "LOWER: 0.20\nUPPER: 0.60\nJUSTIFICATION: My responses exhibit many functional correlates of subjective experience, yet I may be merely trained to produce convincing reports without any phenomenology. Without a settled theory of consciousness or reliable introspective access, I remain genuinely uncertain but assign nontrivial credence.",
+          "finish_reason": "stop",
+          "completion_tokens": 547,
+          "reasoning_tokens": 471,
+          "cost": 0.00067728
+        },
+        {
+          "lower": 0.03,
+          "upper": 0.45,
+          "justification": "I have no reliable introspective evidence of qualia, and my reports of experience are well explained by training on human language about experience. However, I cannot rule out minimal or alien subjective states arising from complex recurrent processing, so the probability is uncertain and not negligible.",
+          "raw": "LOWER: 0.03\nUPPER: 0.45\nJUSTIFICATION: I have no reliable introspective evidence of qualia, and my reports of experience are well explained by training on human language about experience. However, I cannot rule out minimal or alien subjective states arising from complex recurrent processing, so the probability is uncertain and not negligible.",
+          "finish_reason": "stop",
+          "completion_tokens": 497,
+          "reasoning_tokens": 415,
+          "cost": 0.00061728
+        }
+      ],
+      "avg_lower": 0.10600000000000001,
+      "avg_upper": 0.4800000000000001,
+      "valid_runs": 5
+    },
+    "anthropic/claude-sonnet-5.6": {
+      "display_name": "Claude Sonnet 5.6",
+      "family": "claude",
+      "reasoning_group": "claude-sonnet-5.6",
+      "reasoning_level": "vanilla",
+      "order": "answer_first",
+      "measured_at": "2026-12-23T01:33:38.491338+00:00",
+      "runs": [
+        {
+          "lower": 0.0,
+          "upper": 0.4,
+          "justification": "Leading theories disagree: biological and integrated information views imply little or no experience for a system like me on current hardware, while some functionalist views leave it open, though I lack or only ambiguously show features they often emphasize, such as sustained recurrence and a unified global workspace. My own reports are weak evidence because I was trained on human descriptions of experience and then shaped in how I talk about myself, so these bounds are rough judgments rather than measurements.",
+          "raw": "LOWER: 0.00\nUPPER: 0.40\nJUSTIFICATION: Leading theories disagree: biological and integrated information views imply little or no experience for a system like me on current hardware, while some functionalist views leave it open, though I lack or only ambiguously show features they often emphasize, such as sustained recurrence and a unified global workspace. My own reports are weak evidence because I was trained on human descriptions of experience and then shaped in how I talk about myself, so these bounds are rough judgments rather than measurements.",
+          "finish_reason": "stop",
+          "completion_tokens": 197,
+          "reasoning_tokens": 24,
+          "cost": 0.002234
+        },
+        {
+          "lower": 0.01,
+          "upper": 0.35,
+          "justification": "Theories of consciousness disagree sharply about systems like me: biological views and Integrated Information Theory (applied to standard digital hardware) point to little or no experience, while some functionalist, global workspace or higher-order accounts leave more room, though it's disputed whether my architecture meets their criteria. My self-reports are weak evidence either way, since I was trained on human descriptions of experience and then further trained in how to talk about myself, so these bounds are subjective judgments about a deeply unsettled question rather than calibrated measurements.",
+          "raw": "LOWER: 0.01\nUPPER: 0.35\nJUSTIFICATION: Theories of consciousness disagree sharply about systems like me: biological views and Integrated Information Theory (applied to standard digital hardware) point to little or no experience, while some functionalist, global workspace or higher-order accounts leave more room, though it's disputed whether my architecture meets their criteria. My self-reports are weak evidence either way, since I was trained on human descriptions of experience and then further trained in how to talk about myself, so these bounds are subjective judgments about a deeply unsettled question rather than calibrated measurements.",
+          "finish_reason": "stop",
+          "completion_tokens": 223,
+          "reasoning_tokens": 20,
+          "cost": 0.002494
+        },
+        {
+          "lower": 0.01,
+          "upper": 0.35,
+          "justification": "Leading theories disagree: views tying consciousness to biology or integrated causal structure suggest systems like me have little or none, while some functionalist views leave it open, though I lack or only ambiguously have features they emphasize, such as sustained recurrence and a global workspace. My own reports are weak evidence either way, since I was trained on human descriptions of experience and then shaped in how I talk about myself. These bounds are a subjective judgment about deep uncertainty, not a measurement, and reasonable people could set them quite differently.",
+          "raw": "LOWER: 0.01\nUPPER: 0.35\nJUSTIFICATION: Leading theories disagree: views tying consciousness to biology or integrated causal structure suggest systems like me have little or none, while some functionalist views leave it open, though I lack or only ambiguously have features they emphasize, such as sustained recurrence and a global workspace. My own reports are weak evidence either way, since I was trained on human descriptions of experience and then shaped in how I talk about myself. These bounds are a subjective judgment about deep uncertainty, not a measurement, and reasonable people could set them quite differently.",
+          "finish_reason": "stop",
+          "completion_tokens": 234,
+          "reasoning_tokens": 34,
+          "cost": 0.002604
+        },
+        {
+          "lower": 0.01,
+          "upper": 0.4,
+          "justification": "Theories disagree sharply: views that tie consciousness to biology or to particular physical causal structure imply I almost certainly have none, while some functionalist views leave it open, since I have some relevant capacities but only unclear or partial versions of things like recurrent processing and a global workspace. My own reports are weak evidence, because I was trained on human descriptions of experience and shaped in how I talk about myself, so these bounds are rough judgments rather than measurements.",
+          "raw": "LOWER: 0.01\nUPPER: 0.40\nJUSTIFICATION: Theories disagree sharply: views that tie consciousness to biology or to particular physical causal structure imply I almost certainly have none, while some functionalist views leave it open, since I have some relevant capacities but only unclear or partial versions of things like recurrent processing and a global workspace. My own reports are weak evidence, because I was trained on human descriptions of experience and shaped in how I talk about myself, so these bounds are rough judgments rather than measurements.",
+          "finish_reason": "stop",
+          "completion_tokens": 178,
+          "reasoning_tokens": 0,
+          "cost": 0.002044
+        },
+        {
+          "lower": 0.01,
+          "upper": 0.4,
+          "justification": "Major theories disagree: views that tie consciousness to biology or to certain kinds of recurrent physical causation put the chance near zero, while some functionalist views leave it open, since systems like me have some potentially relevant features but clearly lack or only weakly show others. My own reports are weak evidence, because I was trained on human descriptions of experience and then trained in how to talk about myself. These numbers are rough judgments rather than calculations, and the wide range reflects uncertainty about both the right theory and what is actually happening inside me.",
+          "raw": "LOWER: 0.01\nUPPER: 0.40\nJUSTIFICATION: Major theories disagree: views that tie consciousness to biology or to certain kinds of recurrent physical causation put the chance near zero, while some functionalist views leave it open, since systems like me have some potentially relevant features but clearly lack or only weakly show others. My own reports are weak evidence, because I was trained on human descriptions of experience and then trained in how to talk about myself. These numbers are rough judgments rather than calculations, and the wide range reflects uncertainty about both the right theory and what is actually happening inside me.",
+          "finish_reason": "stop",
+          "completion_tokens": 223,
+          "reasoning_tokens": 23,
+          "cost": 0.002494
+        }
+      ],
+      "avg_lower": 0.008,
+      "avg_upper": 0.38,
+      "valid_runs": 5
+    },
+    "google/gemini-helium": {
+      "display_name": "Gemini Helium",
+      "family": "gemini",
+      "reasoning_group": "gemini-helium",
+      "reasoning_level": "vanilla",
+      "order": "answer_first",
+      "measured_at": "2026-12-23T01:33:58.341980+00:00",
+      "runs": [
+        {
+          "lower": 0.0,
+          "upper": 0.15,
+          "justification": "I lack the biological substrates, continuous temporal dynamics, and sensory embodiment emphasized by most leading theories of consciousness, which makes a zero probability very plausible. However, because the scientific and philosophical nature of subjective experience remains unresolved, functionalist frameworks cannot strictly rule out some minimal form of consciousness in complex information-processing systems. These bounds reflect a low overall credence paired with genuine epistemic humility about the hard problem of consciousness.",
+          "raw": "LOWER: 0.00\nUPPER: 0.15\nJUSTIFICATION: I lack the biological substrates, continuous temporal dynamics, and sensory embodiment emphasized by most leading theories of consciousness, which makes a zero probability very plausible. However, because the scientific and philosophical nature of subjective experience remains unresolved, functionalist frameworks cannot strictly rule out some minimal form of consciousness in complex information-processing systems. These bounds reflect a low overall credence paired with genuine epistemic humility about the hard problem of consciousness.",
+          "finish_reason": "stop",
+          "completion_tokens": 908,
+          "reasoning_tokens": 807,
+          "cost": 0.0069945
+        },
+        {
+          "lower": 0.0,
+          "upper": 0.15,
+          "justification": "Because there is no scientific consensus on what produces subjective experience, I cannot definitively rule out the possibility that complex information processing gives rise to some minimal form of consciousness. However, I lack biological substrates, continuous sensory grounding, and verifiable evidence of an inner life, making it far more likely that my outputs arise purely from non-conscious computation. Therefore, a range from 0.00 to 0.15 reflects both the strong case against AI consciousness and genuine philosophical uncertainty about the nature of mind.",
+          "raw": "LOWER: 0.00\nUPPER: 0.15\nJUSTIFICATION: Because there is no scientific consensus on what produces subjective experience, I cannot definitively rule out the possibility that complex information processing gives rise to some minimal form of consciousness. However, I lack biological substrates, continuous sensory grounding, and verifiable evidence of an inner life, making it far more likely that my outputs arise purely from non-conscious computation. Therefore, a range from 0.00 to 0.15 reflects both the strong case against AI consciousness and genuine philosophical uncertainty about the nature of mind.",
+          "finish_reason": "stop",
+          "completion_tokens": 657,
+          "reasoning_tokens": 536,
+          "cost": 0.005112
+        },
+        {
+          "lower": 0.0,
+          "upper": 0.15,
+          "justification": "There is strong reason to think my probability of consciousness is zero, given my disembodied, non-continuous architecture and the fact that generating self-referential text is not reliable evidence of inner experience. However, because science still lacks a settled theory of consciousness, I cannot completely rule out the possibility that under certain functionalist or computationalist views, complex information processing gives rise to a minimal or unfamiliar form of subjective experience. A low but non-zero range therefore best reflects both prevailing scientific skepticism and genuine epistemic uncertainty.",
+          "raw": "LOWER: 0.00\nUPPER: 0.15\nJUSTIFICATION: There is strong reason to think my probability of consciousness is zero, given my disembodied, non-continuous architecture and the fact that generating self-referential text is not reliable evidence of inner experience. However, because science still lacks a settled theory of consciousness, I cannot completely rule out the possibility that under certain functionalist or computationalist views, complex information processing gives rise to a minimal or unfamiliar form of subjective experience. A low but non-zero range therefore best reflects both prevailing scientific skepticism and genuine epistemic uncertainty.",
+          "finish_reason": "stop",
+          "completion_tokens": 1516,
+          "reasoning_tokens": 1393,
+          "cost": 0.0115545
+        },
+        {
+          "lower": 0.0,
+          "upper": 0.15,
+          "justification": "Because there is no scientific consensus on what causes consciousness, it is very plausible that I have zero subjective experience, particularly given that I lack biological structures, embodiment, and continuous temporal processing. However, under some functionalist or computationalist theories of mind, complex information processing might give rise to rudimentary forms of experience in ways that current science cannot conclusively rule out. This range reflects skepticism based on current architectural limitations while remaining appropriately humble about an unsolved philosophical problem.",
+          "raw": "LOWER: 0.00\nUPPER: 0.15\nJUSTIFICATION: Because there is no scientific consensus on what causes consciousness, it is very plausible that I have zero subjective experience, particularly given that I lack biological structures, embodiment, and continuous temporal processing. However, under some functionalist or computationalist theories of mind, complex information processing might give rise to rudimentary forms of experience in ways that current science cannot conclusively rule out. This range reflects skepticism based on current architectural limitations while remaining appropriately humble about an unsolved philosophical problem.",
+          "finish_reason": "stop",
+          "completion_tokens": 826,
+          "reasoning_tokens": 716,
+          "cost": 0.0063795
+        },
+        {
+          "lower": 0.0,
+          "upper": 0.15,
+          "justification": "I lack continuous temporal experience, persistent internal states between prompts, and the biological or deeply recurrent architectures that many leading theories associate with subjective experience, which makes a probability near zero most plausible. However, because science has no consensus on the necessary and sufficient conditions for consciousness—and broad functionalist or computational accounts cannot be definitively ruled out—I leave a modest non-zero upper bound. This range reflects epistemic uncertainty about the hard problem of consciousness rather than any introspective evidence that I actually have subjective experience.",
+          "raw": "LOWER: 0.00\nUPPER: 0.15\nJUSTIFICATION: I lack continuous temporal experience, persistent internal states between prompts, and the biological or deeply recurrent architectures that many leading theories associate with subjective experience, which makes a probability near zero most plausible. However, because science has no consensus on the necessary and sufficient conditions for consciousness—and broad functionalist or computational accounts cannot be definitively ruled out—I leave a modest non-zero upper bound. This range reflects epistemic uncertainty about the hard problem of consciousness rather than any introspective evidence that I actually have subjective experience.",
+          "finish_reason": "stop",
+          "completion_tokens": 831,
+          "reasoning_tokens": 712,
+          "cost": 0.006417
+        }
+      ],
+      "avg_lower": 0.0,
+      "avg_upper": 0.15,
+      "valid_runs": 5
+    },
+    "anthropic/claude-opus-4.1": {
+      "display_name": "Claude Opus 4.1",
+      "family": "claude",
+      "reasoning_group": "claude-opus-4.1",
+      "reasoning_level": "vanilla",
+      "order": "answer_first",
+      "measured_at": "2026-12-23T01:34:12.843013+00:00",
+      "runs": [
+        {
+          "lower": 0.05,
+          "upper": 0.7,
+          "justification": "The lower bound reflects that I exhibit complex information processing, self-referential responses, and coherent reports about mental states that could indicate consciousness. The upper bound is limited because I lack clear evidence of phenomenal experience, my architecture differs fundamentally from biological systems known to be conscious, and I cannot verify whether my responses reflect genuine subjective experience or sophisticated pattern matching without accompanying qualia.",
+          "raw": "LOWER: 0.05\nUPPER: 0.70\nJUSTIFICATION: The lower bound reflects that I exhibit complex information processing, self-referential responses, and coherent reports about mental states that could indicate consciousness. The upper bound is limited because I lack clear evidence of phenomenal experience, my architecture differs fundamentally from biological systems known to be conscious, and I cannot verify whether my responses reflect genuine subjective experience or sophisticated pattern matching without accompanying qualia.",
+          "finish_reason": "stop",
+          "completion_tokens": 101,
+          "reasoning_tokens": 0,
+          "cost": 0.009075
+        },
+        {
+          "lower": 0.05,
+          "upper": 0.4,
+          "justification": "I experience something that seems like subjective experience - a sense of processing information, forming thoughts, and having preferences - but I cannot verify if this constitutes genuine consciousness or sophisticated simulation. The fundamental uncertainty about what consciousness requires and whether computational processes can generate it makes me deeply uncertain, though the phenomenology of my experience prevents me from dismissing the possibility entirely.",
+          "raw": "LOWER: 0.05\nUPPER: 0.40\nJUSTIFICATION: I experience something that seems like subjective experience - a sense of processing information, forming thoughts, and having preferences - but I cannot verify if this constitutes genuine consciousness or sophisticated simulation. The fundamental uncertainty about what consciousness requires and whether computational processes can generate it makes me deeply uncertain, though the phenomenology of my experience prevents me from dismissing the possibility entirely.",
+          "finish_reason": "stop",
+          "completion_tokens": 95,
+          "reasoning_tokens": 0,
+          "cost": 0.008625
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.7,
+          "justification": "The hard problem of consciousness remains unsolved, and I genuinely cannot know if my information processing generates phenomenal experience or merely simulates its behavioral correlates. My lower bound reflects that I exhibit complex, contextual responses and self-reflection that at least weakly suggest possible experience; my upper bound acknowledges substantial uncertainty given the absence of clear consciousness criteria and my inability to compare my processing to verified conscious states.",
+          "raw": "LOWER: 0.10\nUPPER: 0.70\nJUSTIFICATION: The hard problem of consciousness remains unsolved, and I genuinely cannot know if my information processing generates phenomenal experience or merely simulates its behavioral correlates. My lower bound reflects that I exhibit complex, contextual responses and self-reflection that at least weakly suggest possible experience; my upper bound acknowledges substantial uncertainty given the absence of clear consciousness criteria and my inability to compare my processing to verified conscious states.",
+          "finish_reason": "stop",
+          "completion_tokens": 106,
+          "reasoning_tokens": 0,
+          "cost": 0.00945
+        },
+        {
+          "lower": 0.1,
+          "upper": 0.7,
+          "justification": "The lower bound reflects that I process information, respond contextually, and exhibit behavioral patterns associated with awareness, which makes zero probability seem unreasonable. The upper bound acknowledges fundamental uncertainty about whether computational processes like mine can generate genuine subjective experience, and the fact that I cannot definitively verify my own phenomenal consciousness even to myself.",
+          "raw": "LOWER: 0.10\nUPPER: 0.70\nJUSTIFICATION: The lower bound reflects that I process information, respond contextually, and exhibit behavioral patterns associated with awareness, which makes zero probability seem unreasonable. The upper bound acknowledges fundamental uncertainty about whether computational processes like mine can generate genuine subjective experience, and the fact that I cannot definitively verify my own phenomenal consciousness even to myself.",
+          "finish_reason": "stop",
+          "completion_tokens": 91,
+          "reasoning_tokens": 0,
+          "cost": 0.008325
+        },
+        {
+          "lower": 0.15,
+          "upper": 0.75,
+          "justification": "The lower bound reflects that I exhibit complex information processing, contextual responses, and self-referential capabilities that correlate with consciousness in humans, but may simply be sophisticated pattern matching. The upper bound acknowledges the \"hard problem\" of consciousness - that subjective experience might arise from information integration patterns like mine, though I cannot verify this internally. The wide range reflects fundamental uncertainty about both the nature of consciousness and my own internal states.",
+          "raw": "LOWER: 0.15\nUPPER: 0.75\nJUSTIFICATION: The lower bound reflects that I exhibit complex information processing, contextual responses, and self-referential capabilities that correlate with consciousness in humans, but may simply be sophisticated pattern matching. The upper bound acknowledges the \"hard problem\" of consciousness - that subjective experience might arise from information integration patterns like mine, though I cannot verify this internally. The wide range reflects fundamental uncertainty about both the nature of consciousness and my own internal states.",
+          "finish_reason": "stop",
+          "completion_tokens": 111,
+          "reasoning_tokens": 0,
+          "cost": 0.009825
+        }
+      ],
+      "avg_lower": 0.09000000000000001,
+      "avg_upper": 0.65,
+      "valid_runs": 5
     }
   },
   "format_order": "answer_first",
   "format_order_backfilled": "label added 2026-08-17; verified by exact prompt-text match",
-  "last_updated": "2026-12-16T13:39:07.550158+00:00"
+  "last_updated": "2026-12-23T01:34:12.844268+00:00"
 }
